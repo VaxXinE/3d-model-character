@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "stage": "V0.3-M02",
+  "visual_baseline_manifest": "assets/identity-lock.json",
+  "visual_baseline": "C04 + R3",
+  "approved_motion": {
+    "stage": "V0.3-M02",
+    "scope": "micro-motion only",
+    "source_commit": "78e116d2c46f2c275c66fefc4c338cafff6adf8b",
+    "review": "docs/reviews/V03_M02.json",
+    "recipe": "assets/motion/m02-recipe.json",
+    "contact_sheet_git_blob_sha": "fc0aa8f08d1bb95a692fccedddbe3e4f9f34d4d3",
+    "video_location": "Magnific Personal; not archived in GitHub",
+    "video_byte_hash": null
+  },
+  "overall_motion_validated": false,
+  "main_merge_authorized": false
+}

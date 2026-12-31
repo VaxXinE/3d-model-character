@@ -1,0 +1,28 @@
+{
+  "stage": "V0.3-M02",
+  "baseline": "C04 + R3",
+  "source_commit": "78e116d2c46f2c275c66fefc4c338cafff6adf8b",
+  "ratings": {
+    "identity": 9,
+    "blink": 9,
+    "gaze": 9,
+    "micro_head": 9,
+    "expression": 9,
+    "temporal_texture": 9,
+    "artifact_free": 9
+  },
+  "average": 9,
+  "threshold": 9,
+  "notes": "Gue approve bro",
+  "decision": "owner_approved",
+  "scope": "micro-motion clip only",
+  "not_tested": [
+    "deliberate_head_turn",
+    "large_expression_change",
+    "voice",
+    "lip_sync",
+    "full_body",
+    "cross_video_identity"
+  ],
+  "main_merge_authorized": false
+}

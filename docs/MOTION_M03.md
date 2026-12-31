@@ -1,0 +1,7 @@
+# V0.3-M03 — Head rotation preparation
+
+M02 owner explicitly approved all seven criteria at 9/10. Scope is the reviewed micro-motion clip, not the whole motion engine. Canonical C04/R3 assets and original visual lock remain unchanged. Motion lock references immutable M02 source commit, review, recipe and frame evidence. MP4 has not been archived or hashed locally; provider video remains in Personal. No main merge.
+
+M03 isolates deliberate small yaw rotation (target 10–15 degrees) and return. Preserve C04 source and M02 quality; no deliberate large expression change. Same model candidate and nominal duration/resolution as M02. Target angles are prompt instructions, not measured. No deterministic seed; no causal or reproducibility claim. Eight review criteria >=9/10 each and explicit owner approval required, including regression against M02. Larger turns, voice, lip sync, body/cloth motion and multi-clip identity remain separate gates.
+
+Blocker: live account balance on 2026-12-31 reported zero remaining free video uses. No M03 generation submitted, no paid service used. Free allowance resets at 00:00 UTC according to provider; recheck live catalog and exact zero user-payable quote before render. No asynchronous job scheduled. M03 page is a plan and local file reviewer only; no placeholder or reused video shown as M03. JS syntax checked, browser behavior not tested. Existing full-resolution master backup remains outside GitHub. Production license and local inference still not validated.

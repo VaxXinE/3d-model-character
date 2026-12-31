@@ -44,8 +44,10 @@
     "full_playback_verified": false,
     "mp4_in_repository": false,
     "audio_verified": false,
-    "notes": "Samples show more stable frontal pose; smile increases toward end; full blink not captured. Identity not proven."
+    "notes": "Samples show more stable frontal pose; smile increases toward end; full blink not captured. Identity not proven.",
+    "owner_review_passed": true
   },
-  "status": "pending_owner_review",
-  "main_merge_authorized": false
+  "status": "owner_approved",
+  "main_merge_authorized": false,
+  "owner_review_path": "docs/reviews/V03_M02.json"
 }

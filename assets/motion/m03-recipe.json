@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "stage": "V0.3-M03",
+  "status": "blocked_free_video_quota_exhausted",
+  "baseline": {
+    "id": "C04 + R3",
+    "source_sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf",
+    "motion_reference": "V0.3-M02 approved"
+  },
+  "provider_candidate": "Magnific",
+  "model_candidate": "grok-imagine-video-1-5",
+  "input": "original C04 start frame, never M02 rendered frame",
+  "prompt": "A continuous five-second photorealistic locked-off broadcast portrait, directly animating the supplied original C04 frame. Preserve the exact facial geometry, cheek fullness, jaw, nose, eye spacing, hairline, skin texture, outfit seams and fabric grain, jewelry, hands, lighting and background. Restrained natural head rotation only. 0–1 s: relaxed frontal gaze, subtle breathing. 1–2.5 s: turn head slowly about 10–15 degrees toward her left, eyes follow smoothly without exaggerated movement. 2.5–3 s: briefly hold the angle. 3–4.5 s: smoothly return to the original frontal pose. 4.5–5 s: settle into original relaxed expression. Preserve the original smile shape, stable pupils and natural eyelid behavior. No speech, large gestures, beautification, reshaping, camera movement, cuts, zoom, text, distortion or flicker. Silent.",
+  "requested": {
+    "duration_seconds": 5,
+    "aspect_ratio": "3:4",
+    "resolution": "480p",
+    "audio_intent": "silent"
+  },
+  "timeline": [
+    {
+      "start": 0,
+      "end": 1,
+      "action": "frontal neutral"
+    },
+    {
+      "start": 1,
+      "end": 2.5,
+      "action": "turn toward subject left about 10–15 degrees"
+    },
+    {
+      "start": 2.5,
+      "end": 3,
+      "action": "brief hold"
+    },
+    {
+      "start": 3,
+      "end": 4.5,
+      "action": "return smoothly"
+    },
+    {
+      "start": 4.5,
+      "end": 5,
+      "action": "settle"
+    }
+  ],
+  "criteria": {
+    "identity": "Identitas wajah C04 saat menoleh",
+    "rotation": "Kealamian dan kehalusan rotasi kepala",
+    "return": "Kembali ke posisi depan tanpa perubahan wajah",
+    "gaze": "Koordinasi tatapan dan kepala",
+    "expression": "Stabilitas ekspresi ringan",
+    "texture": "Konsistensi kulit, rambut dan pakaian",
+    "artifacts": "Bebas distorsi, warping dan flickering",
+    "micro_regression": "Kualitas micro-motion tetap sekelas M02"
+  },
+  "threshold": 9,
+  "rendered": false,
+  "cost": {
+    "credits_spent_this_stage": 0,
+    "require_exact_zero_user_payable_before_render": true
+  },
+  "main_merge_authorized": false
+}
