@@ -1,0 +1,51 @@
+{
+  "stage": "V0.3-M02",
+  "baseline": {
+    "id": "C04 + R3",
+    "source_sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf"
+  },
+  "input": "reuse same original C04 start frame creation as M01",
+  "provider": "Magnific",
+  "model": "grok-imagine-video-1-5",
+  "prompt": "A continuous five-second photorealistic locked-off broadcast portrait, directly animating the supplied original C04 frame. Preserve the exact facial geometry, cheek fullness, jaw, nose, eye spacing, hairline, skin texture, outfit seams and fabric grain, jewelry, hands, lighting and background. Restrained living portrait: breathe softly, keep gaze comfortably toward the camera, perform one brief natural blink around the middle, then settle into the original relaxed expression. Head remains almost stationary, only tiny organic postural motion of a few degrees, no deliberate head turn, no change of smile shape, no speech. Natural eyelid closure and reopening, stable pupils, coherent facial texture across all frames, no beautification or reshaping. Fixed camera and exposure. No cuts, zoom, text, exaggerated gestures, distortion or flicker. Silent.",
+  "requested": {
+    "duration_seconds": 5,
+    "resolution": "480p",
+    "aspect_ratio": "3:4",
+    "audio_intent": "silent"
+  },
+  "provider_reported": {
+    "status": "completed",
+    "width": 480,
+    "height": 640,
+    "fps": 24,
+    "frame_count": 121,
+    "duration_seconds": 5.042,
+    "codec": "h264",
+    "audio_codec": "aac"
+  },
+  "cost": {
+    "credits": 0,
+    "free_uses": 1
+  },
+  "evidence": {
+    "path": "assets/motion/m02-contact-sheet.jpg",
+    "git_blob_sha": "fc0aa8f08d1bb95a692fccedddbe3e4f9f34d4d3",
+    "timestamps_seconds": [
+      0,
+      1.5,
+      2.5,
+      3.5,
+      4.8
+    ]
+  },
+  "qa": {
+    "sampled_frames_viewed": true,
+    "full_playback_verified": false,
+    "mp4_in_repository": false,
+    "audio_verified": false,
+    "notes": "Samples show more stable frontal pose; smile increases toward end; full blink not captured. Identity not proven."
+  },
+  "status": "pending_owner_review",
+  "main_merge_authorized": false
+}

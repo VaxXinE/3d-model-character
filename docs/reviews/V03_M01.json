@@ -1,0 +1,18 @@
+{
+  "stage": "V0.3-M01",
+  "baseline": "C04 + R3",
+  "ratings": {
+    "identity": 8,
+    "blink": 7,
+    "gaze": 7,
+    "head": 7,
+    "expression": 7,
+    "temporal_texture": 7,
+    "artifact_free": 7
+  },
+  "average": 7.142857142857143,
+  "display_average": 7.1,
+  "notes": "Tidak ada",
+  "decision": "not_passed",
+  "threshold": 9
+}
