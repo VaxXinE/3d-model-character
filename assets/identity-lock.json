@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "stage": "V0.2.2",
+  "baseline": "C04 + R3",
+  "visual_gate": "passed",
+  "review": {"left": 9, "coherence": 9, "realism": 9},
+  "assets": [
+    {"path": "assets/master/arya-c04.png", "sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf", "bytes": 2300785, "width": 1086, "height": 1448},
+    {"path": "assets/master/arya-r3-sheet.png", "sha256": "83fab3fb654a1a7c0171c864fb2a701357670a17967a76c9d1c9e7f812b78519", "bytes": 2277476, "width": 1536, "height": 1024}
+  ],
+  "source_commit": "d9c918e3bcdf97de866391c70705124da7a16312",
+  "main_merge_authorized": false,
+  "motion_validated": false
+}

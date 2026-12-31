@@ -1,0 +1,13 @@
+{
+  "stage": "V0.2.1-R3",
+  "baseline": "C04",
+  "ratings": {
+    "left": 9,
+    "coherence": 9,
+    "realism": 9
+  },
+  "average": 9,
+  "notes": "Tidak ada",
+  "decision": "visual_gate_passed_owner_directed_continuation",
+  "main_merge_authorized": false
+}
