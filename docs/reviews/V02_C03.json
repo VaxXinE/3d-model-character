@@ -1,0 +1,31 @@
+{
+  "stage": "V0.2-AI",
+  "candidate": "C03",
+  "ratings": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "average": 9,
+  "notes": "Dada nya terlalu berisi bro, kurangin sedikit agar tampak lebih normal sedikit",
+  "decision": "revision_requested",
+  "not_tested": [
+    "motion",
+    "lip_sync",
+    "voice",
+    "teeth",
+    "cross_video_identity"
+  ]
+}

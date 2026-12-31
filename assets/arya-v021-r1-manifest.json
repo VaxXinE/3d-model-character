@@ -1,0 +1,38 @@
+{
+  "version": "0.2.1-R1",
+  "state": "pending_identity_validation",
+  "baseline": {
+    "candidate": "C04",
+    "approval": "owner_approved",
+    "original_file": "polished_news_anchor_portrait.png",
+    "original_dimensions": [
+      1086,
+      1448
+    ],
+    "original_sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf",
+    "original_location": "conversation only",
+    "preview_path": "assets/arya-c04-preview.webp",
+    "preview_git_blob_sha": "53362cb740c3df655ea85f4cdcd7d0cbb7c91d67",
+    "preview_sha256": "b31a37708f6c4068ed3de2f96f0491d1e9993316bbcc42890f26ca1aae4e843e"
+  },
+  "sheet": {
+    "full_resolution_dimensions": [
+      1536,
+      1024
+    ],
+    "full_resolution_sha256": "0ee929e41bcf9a24e976419666bcd4c39591242f246076fc35a857411fb7edf9",
+    "full_resolution_location": "conversation only",
+    "source_generated_sha256": "e06881c7db80ab3ea33574a442c760c0c4c0d94f16a68c421d9fb739b10b2120",
+    "front": "C04 original crop (0,0,1086,1086), Lanczos resized to 512x512, pasted into first cell",
+    "other_panels": "AI generated, pending owner review",
+    "preview_path": "assets/arya-v021-r1-preview.webp",
+    "preview_dimensions": [
+      480,
+      320
+    ],
+    "preview_git_blob_sha": "b0500e9e9b8c290d0ef9cade284944a471134dc9",
+    "preview_sha256": "b91eb93840e1d7fc774414670d6bfc314ea8d458ec9f45445aed3fe2eb05cf11"
+  },
+  "identity_lock": "not_final",
+  "motion": "not_tested"
+}
