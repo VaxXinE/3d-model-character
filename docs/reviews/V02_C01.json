@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "stage": "V0.2-AI",
+  "candidate": "C01",
+  "ratings": {
+    "identity": 9,
+    "skin": 8,
+    "eyes": 8,
+    "mouth": 8,
+    "hair": 8,
+    "expression": 8,
+    "hands": 8,
+    "body": 8,
+    "presenter": 8,
+    "realism": 8
+  },
+  "average": 8.1,
+  "assessed_count": 10,
+  "notes": "Udah semua seperti manusia asli, tapi gue pengen tubuhnya itu lebih berisi agar lebih terkesan sexy",
+  "not_tested": [
+    "motion",
+    "lip_sync",
+    "voice",
+    "teeth",
+    "identity_consistency"
+  ],
+  "decision": "revision_requested"
+}

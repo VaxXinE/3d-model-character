@@ -1,0 +1,25 @@
+{
+  "version": "0.2-ai",
+  "candidate": "C02",
+  "parent": "C01",
+  "state": "pending_owner_review",
+  "medium": "static_ai_generated_portrait",
+  "source": "ChatGPT image generation",
+  "revision": "fuller feminine body proportions, professional outfit; aim to preserve facial identity",
+  "mobile": {
+    "path": "assets/arya-v02-c02-mobile.webp",
+    "width": 320,
+    "height": 427,
+    "bytes": 3228,
+    "git_blob_sha": "4c78c4fd6c439381586c37581486ae0032f25a70",
+    "sha256": "a59d4f7817a39a134858a83b55366b955ccab61a44c2b2b1373ca1232fa87106"
+  },
+  "original": {
+    "width": 1056,
+    "height": 1408,
+    "location": "conversation only"
+  },
+  "motion": "not_implemented",
+  "voice": "not_implemented",
+  "lip_sync": "not_implemented"
+}
