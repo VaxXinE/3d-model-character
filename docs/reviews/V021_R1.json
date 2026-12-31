@@ -1,0 +1,21 @@
+{
+  "stage": "V0.2.1-R1",
+  "baseline": "C04",
+  "ratings": {
+    "left": 5,
+    "right": 9,
+    "profile": 5,
+    "smile": 9,
+    "serious": 9,
+    "face": 9,
+    "eyes": 9,
+    "hair": 9,
+    "material": 9,
+    "teeth": 9,
+    "realism": 9
+  },
+  "average": 8.272727272727273,
+  "display_average": 8.3,
+  "notes": "Gue masih merasa kurang mirip untuk profile samping dan tiga perempat kiri nya bro",
+  "decision": "targeted_revision_required"
+}

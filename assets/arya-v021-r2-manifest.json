@@ -1,0 +1,59 @@
+{
+  "stage": "V0.2.1-R2",
+  "state": "pending_owner_review",
+  "baseline": {
+    "id": "C04",
+    "original_sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf"
+  },
+  "source_r1": {
+    "commit": "6ad02ffd129c9c3b8d323771ae19a32203177421",
+    "full_sheet_sha256": "0ee929e41bcf9a24e976419666bcd4c39591242f246076fc35a857411fb7edf9",
+    "unchanged_panels": [
+      "front",
+      "right",
+      "smile",
+      "serious"
+    ]
+  },
+  "revised_panels": [
+    {
+      "id": "left",
+      "source_crop": [
+        512,
+        0,
+        1024,
+        512
+      ]
+    },
+    {
+      "id": "profile",
+      "source_crop": [
+        0,
+        512,
+        512,
+        1024
+      ]
+    }
+  ],
+  "generated_source_sha256": "08fe005964c9029763b6cf2738e2215a0c860bccc8ce8e0fc0c76e87da8d9fdb",
+  "full_composite": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "7d00031b7b17fb5304ee713b34acda7daa8e97a57a4fde97feee6e2a80d06253",
+    "location": "conversation",
+    "preserved_regions_pixel_equal": true
+  },
+  "preview": {
+    "path": "assets/arya-v021-r2-patches.webp",
+    "dimensions": [
+      480,
+      240
+    ],
+    "bytes": 4774,
+    "sha256": "b431eb6930fba22d1da914786f17d84b8a966f8c3762a7afdb3245e1da3135cd",
+    "git_blob_sha": "24210a2a8a339163eff18cb10fce875a0f65b91a"
+  },
+  "identity_lock": "not_final"
+}
