@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "stage": "V0.3-M01",
+  "baseline": {
+    "id": "C04",
+    "sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf"
+  },
+  "provider": "Magnific",
+  "model": "grok-imagine-video-1-5",
+  "input": "approved original C04 start frame",
+  "prompt": "Five-second silent photorealistic broadcast camera test. Animate the exact approved fictional adult presenter in the supplied starting portrait. Fixed camera, same seated framing, exact facial identity, facial proportions, skin pores, hairline, navy woven blazer, cream ribbed top, necklace, watch, microphone, hands on desk and blue studio. 0–1 s: relaxed gaze into lens, subtle breathing. 1–2 s: one soft natural blink. 2–3.5 s: gently turn head a few degrees toward her left, eyes follow naturally. 3.5–5 s: return to camera, slight warm closed-mouth smile, settle. Keep shoulders and hands still except natural tiny breathing movement. No talking, no large gestures, no camera move, no cuts, no zoom, no changing face or outfit, no skin smoothing, no flicker, no warped anatomy, no text. Preserve real fabric folds and contact shadows.",
+  "requested": {
+    "duration_seconds": 5,
+    "aspect_ratio": "3:4",
+    "resolution": "480p",
+    "audio_intent": "silent"
+  },
+  "provider_reported": {
+    "status": "completed",
+    "width": 480,
+    "height": 640,
+    "fps": 24,
+    "frame_count": 121,
+    "duration_seconds": 5.042,
+    "codec": "h264",
+    "audio_codec": "aac"
+  },
+  "cost": {
+    "credits": 0,
+    "free_uses": 1
+  },
+  "evidence": {
+    "path": "assets/motion/m01-contact-sheet.jpg",
+    "git_blob_sha": "704a92997bc4a5bd11b722e398de17232d66b9ce",
+    "timestamps_seconds": [
+      0,
+      1.2,
+      2.8,
+      4.8
+    ]
+  },
+  "qa": {
+    "sampled_frames_viewed": true,
+    "full_playback_verified": false,
+    "mp4_downloaded": false,
+    "actual_audio_verified": false,
+    "identity_approved": false,
+    "notes": "Visible head turn and return, eyelid lowering and slight smile. Frontal face appears somewhat slimmer than C04; clothing and pose generally similar in sampled frames. Temporal continuity not established."
+  },
+  "status": "pending_owner_review",
+  "main_merge_authorized": false
+}
