@@ -1,0 +1,48 @@
+{
+  "version": "0.2-ai",
+  "candidate": "C03",
+  "parent": "C02",
+  "state": "pending_owner_review",
+  "medium": "static_ai_generated_portrait",
+  "source": "ChatGPT image generation",
+  "revision": "material realism and fine surface detail; preserve C02 identity and fuller body as targets",
+  "mobile": {
+    "path": "assets/arya-v02-c03-mobile.webp",
+    "width": 320,
+    "height": 427,
+    "bytes": 5096,
+    "git_blob_sha": "1232334c13498e979c40d5b6110d61118f1d4807",
+    "sha256": "ea7a4036982ee79fa6655969a094b55feb673cf8d79c398a90e1f6ee324a883e"
+  },
+  "detail": {
+    "path": "assets/arya-v02-c03-detail.webp",
+    "width": 320,
+    "height": 200,
+    "bytes": 3308,
+    "git_blob_sha": "ea38f29d3f622e6fe65af6cf72ef6d00fd86247c",
+    "sha256": "00af4fb696dfbb1c70dd09ff13ec988d51fda9fd273f3b7e741870b43e9255a5",
+    "source_crops_xyxy": [
+      [
+        73,
+        1040,
+        233,
+        1240
+      ],
+      [
+        575,
+        975,
+        735,
+        1175
+      ]
+    ],
+    "encoding": "lossy WebP quality 55, source-pixel crops, no sharpening"
+  },
+  "original": {
+    "width": 1086,
+    "height": 1448,
+    "location": "conversation only"
+  },
+  "motion": "not_implemented",
+  "voice": "not_implemented",
+  "lip_sync": "not_implemented"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "stage": "V0.2-AI",
+  "candidate": "C02",
+  "ratings": {
+    "identity": 9,
+    "skin": 9,
+    "eyes": 9,
+    "mouth": 9,
+    "hair": 9,
+    "expression": 9,
+    "hands": 9,
+    "body": 9,
+    "presenter": 9,
+    "realism": 9
+  },
+  "average": 9,
+  "assessed_count": 10,
+  "notes": "Sudah lebih terlihat seperti manusia asli, tetapi di bagian pakaiannya terlalu halus bro tidak ada tekstur yang terkesan seperti kain dan gue pengen detail seperti itu juga diperhatikan di seluruh aspek seperti lipatan baju dan sejenisnya bro",
+  "not_tested": [
+    "motion",
+    "lip_sync",
+    "voice",
+    "teeth",
+    "identity_consistency"
+  ],
+  "decision": "revision_requested"
+}
