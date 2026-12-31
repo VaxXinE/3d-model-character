@@ -1,0 +1,27 @@
+{
+  "version": "0.2-ai",
+  "candidate": "C01",
+  "state": "pending_owner_review",
+  "medium": "static_ai_generated_portrait",
+  "source": "ChatGPT image generation",
+  "mobile": {
+    "path": "assets/arya-v02-mobile.webp",
+    "width": 320,
+    "height": 427,
+    "bytes": 5010,
+    "git_blob_sha": "e6b325e506b5418d9a4902a497fc5857cfbc012a"
+  },
+  "original": {
+    "width": 1056,
+    "height": 1408,
+    "location": "conversation only"
+  },
+  "v01": {
+    "status": "rejected",
+    "average": 1,
+    "all_criteria": 1
+  },
+  "motion": "not_implemented",
+  "voice": "not_implemented",
+  "lip_sync": "not_implemented"
+}

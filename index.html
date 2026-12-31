@@ -1,54 +1,19 @@
-<!DOCTYPE html>
-<html lang="id"><head><meta charset="utf-8"><title>Arya 3D Studio</title>
-<meta name="claude:search" content="Interactive real-time 3D viewer of Arya, an original realistic virtual presenter in a cream blazer. Change poses, facial blendshapes, IK handles, three-point lights, soft shadows and depth of field, switch on wireframe, UV checker, normal and roughness views, then take vertical 9:16 photos or video. Similar to a character or MetaHuman viewer.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;650&display=swap">
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Arya — AI Character V0.2</title>
 <style>
-:root{--ink:#191a24;--soft:#5d6072;--line:#e2e3ea;--acc:#3a45c4;--tint:#eceefb}
-*{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:#8e9fd2;color:var(--ink);font:16px/1.45 Onest,system-ui,sans-serif;color-scheme:light;overflow:hidden;-webkit-tap-highlight-color:transparent}
-#stage{position:fixed;inset:0;overflow:hidden}
-canvas{display:block;width:100%;height:100%;touch-action:none;object-fit:contain;outline-offset:-3px}
-h1{position:absolute;left:18px;top:12px;margin:0;font-size:26px;font-weight:650;line-height:1.1;color:#fff;text-shadow:0 1px 10px #0005;pointer-events:none}
-#load{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;background:#8e9fd2;color:var(--ink);padding:24px}
-#load progress{width:min(260px,70vw);height:8px;accent-color:var(--acc)}
-#rec{position:absolute;right:16px;top:14px;background:#c81e2b;color:#fff;padding:6px 12px;border-radius:20px;font-size:14px;font-weight:500}
-#ui{position:fixed;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;display:flex;flex-direction:column-reverse}
-nav{display:flex;padding:4px 4px 6px;border-top:1px solid var(--line)}
-button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px}
-nav button{flex:1;padding:0 2px;font-size:13px;color:var(--soft);border-radius:10px}
-nav button[aria-expanded=true]{color:var(--acc);font-weight:650;background:var(--tint)}
-:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
-section{height:min(36vh,310px);overflow-y:auto;padding:14px 16px 18px;overscroll-behavior:contain}
-section[hidden]{display:none}
-h2{font-size:15px;font-weight:650;margin:16px 0 6px}h2:first-child{margin-top:0}
-p{margin:4px 0 8px;font-size:14px;color:var(--soft)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{padding:0 15px;border-radius:22px;background:#f1f2f6;font-size:15px}
-.chips button[aria-pressed=true]{background:var(--acc);color:#fff}
-.chips .sw{width:44px;padding:0;border:3px solid #fff;box-shadow:0 0 0 1px #b9bccb}
-.chips .sw[aria-pressed=true]{box-shadow:0 0 0 3px var(--acc)}
-label{display:grid;grid-template-columns:minmax(0,8.6em) minmax(0,1fr);align-items:center;gap:12px;min-height:44px;font-size:15px}
-input[type=range]{width:100%;height:32px;accent-color:var(--acc);margin:0}
-label.t{grid-template-columns:minmax(0,1fr) auto}
-input[type=checkbox]{appearance:none;width:48px;height:28px;border-radius:14px;background:#c3c6d3;position:relative;margin:0;cursor:pointer}
-input[type=checkbox]::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .15s}
-input[type=checkbox]:checked{background:var(--acc)}input[type=checkbox]:checked::after{left:23px}
-@media(min-width:820px){
- #stage{right:380px;display:grid;place-items:center}
- #wrap{position:relative;height:100%;aspect-ratio:9/16;max-width:100%}
- #ui{left:auto;top:0;width:380px;border-radius:0;flex-direction:column}
- nav{border:0;border-bottom:1px solid var(--line);padding:8px}section{height:auto;flex:1;padding:18px 22px}
-}
-@media(max-width:819px){#wrap{position:absolute;inset:0}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
-</head><body>
-<main id="stage"><div id="wrap"><canvas id="c" tabindex="0" aria-label="Arya dalam 3D. Geser untuk memutar, cubit untuk zoom."></canvas><h1>Arya</h1>
-<div id="rec" hidden>Merekam 0 dtk</div>
-<div id="load"><strong id="lt">Memuat Arya…</strong><progress id="lp" max="100" value="0"></progress></div></div></main>
-<div id="ui"><nav id="nav"></nav><div id="panes"></div></div>
-<script type="module" src="app.js"></script>
-</body></html>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f8;color:#202533;font:16px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dfe3eb;padding:16px 20px}h1{font-size:22px;margin:0}h2{font-size:18px;margin:0 0 8px}p{margin:8px 0}.small{font-size:13px;color:#545e70}.tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#535e70}main{max-width:1000px;margin:auto;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}.panel{background:white;border:1px solid #dfe3eb;border-radius:12px;padding:16px}figure{margin:0}img{width:100%;max-width:480px;height:auto;display:block;margin:auto;border-radius:8px;background:#dce2ed}figcaption{margin-top:8px}.row{display:grid;grid-template-columns:1fr 100px;align-items:center;gap:8px;margin:12px 0}select,textarea,button{font:inherit}select,textarea{border:1px solid #aeb8c8;border-radius:7px;padding:9px;background:white;color:#202533}textarea{width:100%;resize:vertical}button{min-height:46px;padding:10px 16px;border:1px solid #243963;background:#243963;color:white;border-radius:8px;cursor:pointer}button.secondary{background:white;color:#243963}button:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #85a3fa;outline-offset:2px}.actions{display:flex;gap:8px;flex-wrap:wrap}.status{min-height:1.5em}.note{border-left:3px solid #8a95ac;padding-left:12px}.error{color:#a02626}a{color:#243963}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}@media(max-width:720px){main{grid-template-columns:1fr;padding:12px;gap:12px}header{padding:14px 16px}.panel{padding:14px}img{max-width:100%}}
+</style></head><body><header><div class="tag">Arya Digital Human · V0.2 AI</div><h1>Character identity review</h1><p class="small">Kandidat baru · Foto AI statis · Belum disetujui</p></header>
+<main><section class="panel"><h2>AI portrait — C01</h2><figure><img id="portrait" src="assets/arya-v02-mobile.webp" width="320" height="427" alt="Kandidat karakter Arya fiktif, presenter dewasa dengan blazer navy dan tangan di meja studio"><figcaption class="small">Preview WebP 320 × 427, versi ringan dari gambar AI asli. Ketuk gambar untuk membuka aset secara terpisah.</figcaption></figure><p id="imageStatus" role="status" class="small"></p><p class="note small">Ini foto AI, bukan model 3D, video, atau lip sync. Gigi, anatomi di luar frame, dan gerakan belum bisa dinilai dari foto ini.</p><p class="small"><a href="assets/arya-v02-mobile.webp" target="_blank" rel="noopener">Buka gambar</a> · <a href="https://github.com/VaxXinE/3d-model-character/blob/feature/digital-human-v0.2-ai/docs/DIGITAL_HUMAN_V02.md">Catatan teknis</a></p></section>
+<section class="panel"><h2>Visual review C01</h2><p class="small">Nilai 1–10 hanya untuk bagian yang terlihat. Pilih Belum diuji untuk hal yang tidak dapat dinilai.</p><form id="review"><div id="criteria"></div><label for="notes">Catatan perbaikan</label><textarea id="notes" rows="4" maxlength="4000" placeholder="Bagian mana yang belum terlihat seperti manusia asli?"></textarea><p id="summary" class="small" aria-live="polite"></p><div class="actions"><button type="button" id="copy">Salin hasil review</button><button type="button" id="download" class="secondary">JSON</button></div><p id="status" role="status" class="status small"></p><details><summary>Lihat teks hasil review</summary><pre id="text"></pre></details></form><p class="small">Tidak ada server, unggahan, API berbayar, atau penyimpanan data pribadi. Review hanya di browser sampai disalin atau diekspor.</p></section></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const criteria=[['identity','Identitas dan proporsi wajah'],['skin','Tekstur kulit'],['eyes','Mata dan tatapan'],['mouth','Bibir dan rahang (terlihat)'],['hair','Rambut dan hairline'],['expression','Ekspresi statis'],['hands','Tangan dan jari (terlihat)'],['body','Proporsi tubuh dan pakaian (terlihat)'],['presenter','Kesan presenter profesional'],['realism','Fotorealisme keseluruhan']];
+for(const [key,label] of criteria){const row=document.createElement('label');row.className='row';row.textContent=label;const s=document.createElement('select');s.id='score-'+key;s.setAttribute('aria-label',label);s.add(new Option('Belum diuji',''));for(let i=1;i<=10;i++)s.add(new Option(i+'/10',String(i)));row.append(s);$('criteria').append(row)}
+function report(){const ratings=Object.fromEntries(criteria.map(([k])=>{const v=$('score-'+k).value;return [k,v===''?null:Number(v)]}));const values=Object.values(ratings).filter(v=>v!==null);return {schema_version:1,stage:'V0.2-AI',candidate:'C01',asset_sha:'e6b325e506b5418d9a4902a497fc5857cfbc012a',ratings,assessed_count:values.length,average:values.length?Math.round(values.reduce((a,b)=>a+b,0)/values.length*100)/100:null,notes:$('notes').value,not_tested:['motion','lip_sync','voice','teeth','full_body_outside_frame','identity_consistency'],decision:'pending_owner_approval'}}
+function render(){const r=report();$('summary').textContent=r.assessed_count+'/10 dinilai · Rata-rata '+(r.average===null?'—':r.average.toFixed(1)+'/10');const lines=['Bro, hasil visual review Arya V0.2-AI C01:',...criteria.map(([k,l])=>l+': '+(r.ratings[k]===null?'Belum diuji':r.ratings[k]+'/10')),'Catatan: '+(r.notes||'Tidak ada'),'Gerakan, lip sync, suara, gigi, dan konsistensi antarvideo belum diuji. Jangan merge main tanpa approval.'];$('text').textContent=lines.join('\n');return r}
+$('review').addEventListener('input',render);$('review').addEventListener('submit',e=>e.preventDefault());
+$('copy').addEventListener('click',async()=>{render();try{await navigator.clipboard.writeText($('text').textContent);$('status').textContent='Hasil review disalin.'}catch{$('status').textContent='Clipboard tidak tersedia. Salin teks dari bagian Lihat teks hasil review.';$('text').parentElement.open=true}});
+$('download').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(render(),null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='ARYA_V02_C01_REVIEW.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);$('status').textContent='File review disiapkan.'});
+const img=$('portrait');img.addEventListener('click',()=>window.open(img.src,'_blank','noopener'));function imageState(){if(img.complete&&!img.naturalWidth){$('imageStatus').textContent='Gambar gagal dimuat. Muat ulang halaman.';$('imageStatus').className='error small'}else if(img.naturalWidth){$('imageStatus').textContent='Gambar berhasil dimuat.';$('imageStatus').className='small'}}img.addEventListener('load',imageState);img.addEventListener('error',imageState);imageState();render();
+</script></body></html>
