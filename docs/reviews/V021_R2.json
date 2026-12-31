@@ -1,0 +1,13 @@
+{
+  "stage": "V0.2.1-R2",
+  "baseline": "C04",
+  "ratings": {
+    "left": 8,
+    "profile": 9,
+    "coherence": 8,
+    "realism": 9
+  },
+  "average": 8.5,
+  "notes": "Tidak ada",
+  "decision": "targeted_left_revision_required"
+}

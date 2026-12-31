@@ -1,0 +1,47 @@
+{
+  "stage": "V0.2.1-R3",
+  "state": "pending_owner_review",
+  "baseline": {
+    "id": "C04",
+    "original_sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf"
+  },
+  "source_r2": {
+    "commit": "0e1a977312634e5698fbc10ec2ea0b27b5095713",
+    "full_sheet_sha256": "7d00031b7b17fb5304ee713b34acda7daa8e97a57a4fde97feee6e2a80d06253",
+    "unchanged_panels": [
+      "front",
+      "right",
+      "profile",
+      "smile",
+      "serious"
+    ]
+  },
+  "revised_panel": "left",
+  "generated_source": {
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "sha256": "6cc3c2d0d77037ac22a3b360a594a44f4fcb364e4456a4641868c747a93cc053"
+  },
+  "full_composite": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "83fab3fb654a1a7c0171c864fb2a701357670a17967a76c9d1c9e7f812b78519",
+    "location": "conversation",
+    "preserved_regions_pixel_equal": true
+  },
+  "preview": {
+    "path": "assets/arya-v021-r3-left.webp",
+    "dimensions": [
+      240,
+      240
+    ],
+    "bytes": 2376,
+    "sha256": "8748d234c61c7ca78b4ba4a7fd048f726d4baae2f041f0293226201e2d99f63f",
+    "git_blob_sha": "4b69d817b1b4b4aed783da5d5e24087d251a123c"
+  },
+  "identity_lock": "not_final"
+}
