@@ -1,0 +1,70 @@
+{
+  "stage": "V0.4-V02",
+  "voice": "Putri — Speechma (user supplied)",
+  "source": {
+    "sha256": "a3c3fc6137cdb0c0f9893fce2370a27e25582fdf122436d2562ea6d2f026bd7b",
+    "bytes": 250605,
+    "duration_seconds": 10.44,
+    "codec": "mp3",
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "bitrate_bps": 192000,
+    "integrated_lufs": -15.6,
+    "true_peak_dbtp": -0.7
+  },
+  "master": {
+    "sha256": "cd171c5bbfe5f8a0824da43b23b23cf7f6c47324b75c163d2c4bd351b9e7954d",
+    "bytes": 1002318,
+    "duration_seconds": 10.44,
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "bits_per_sample": 16,
+    "peak_dbfs": -0.7,
+    "rms_dbfs": -14.92,
+    "clipped_samples": 0
+  },
+  "lip_sync_input": {
+    "sha256": "da419be940b715ca90f4de3ae42e21b37e0872428747c776537221a04b128411",
+    "bytes": 334158,
+    "duration_seconds": 10.44,
+    "sample_rate_hz": 16000,
+    "channels": 1,
+    "bits_per_sample": 16,
+    "peak_dbfs": -3.72,
+    "rms_dbfs": -17.94,
+    "clipped_samples": 0
+  },
+  "processing": {
+    "master": "PCM conversion only",
+    "lip_sync": "PCM16 mono 16 kHz, -3 dB gain, no tempo/pitch change, no trimming"
+  },
+  "pauses_below_minus_40_db_min_180ms": [
+    {
+      "start_seconds": 0.023125,
+      "end_seconds": 0.484625,
+      "duration_seconds": 0.4615
+    },
+    {
+      "start_seconds": 4.349375,
+      "end_seconds": 4.551208,
+      "duration_seconds": 0.201833
+    },
+    {
+      "start_seconds": 9.446396,
+      "end_seconds": 9.680208,
+      "duration_seconds": 0.233812
+    }
+  ],
+  "technical_status": "passed_decode_and_format",
+  "voice_selected_by_owner": true,
+  "voice_quality_approved": false,
+  "lip_sync_validated": false,
+  "commercial_license_verified_for_specific_voice": false,
+  "main_merge_authorized": false,
+  "api_credits_spent": 0,
+  "baseline": {
+    "C04_sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf",
+    "R3_sha256": "83fab3fb654a1a7c0171c864fb2a701357670a17967a76c9d1c9e7f812b78519",
+    "motion": "M02 approved unchanged"
+  }
+}
