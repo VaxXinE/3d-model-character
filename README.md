@@ -4,6 +4,8 @@ Karakter orisinal (perempuan dewasa, 25 tahun) untuk pembawa konten video vertik
 
 ![Preview Arya](docs/preview.jpg)
 
+Presenter berita yang berbicara dari audio ada di [`presenter/`](presenter/README.md).
+
 ## Jalankan
 
 ```bash
