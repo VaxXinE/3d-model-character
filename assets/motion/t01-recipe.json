@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "stage": "V0.4-MVV-T01",
+  "status": "rendered_pending_visual_review",
+  "scope": "silent visual speech motion only",
+  "baseline": {
+    "id": "C04 + R3 + M02",
+    "source_sha256": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf"
+  },
+  "provider": "Magnific",
+  "requested_model": "runway-gen45",
+  "reported_model": {
+    "catalog_name": "Runway Gen-4.5",
+    "metadata_model": "runway-gen3-turbo",
+    "backend_identity_verified": false
+  },
+  "prompt": "One continuous photorealistic locked-off broadcast shot of the exact adult fictional presenter in the supplied C04 image. Preserve face geometry, cheek fullness, hairline, skin texture, navy woven blazer, cream top, jewelry, hands on desk and blue studio. She looks into the lens and gently articulates a short greeting as if speaking naturally, with small realistic lip and jaw movements, one natural blink, tiny head motions, calm friendly expression. End with lips resting and relaxed gaze. No large gestures or head turns, no camera movement, cuts, zoom, text, skin smoothing, facial reshaping, warping or flicker. This is a silent visual speech-motion test, not a lip-sync test.",
+  "requested": {
+    "duration_seconds": 5,
+    "aspect_ratio": "3:4",
+    "resolution": "720p",
+    "dialogue": false
+  },
+  "provider_reported": {
+    "status": "completed",
+    "width": 832,
+    "height": 1104,
+    "fps": 24,
+    "frame_count": 121,
+    "duration_seconds": 5.042,
+    "codec": "h264"
+  },
+  "cost": {
+    "user_payable_credits": 0,
+    "free_video_uses": 1
+  },
+  "evidence": {
+    "path": "assets/motion/t01-contact-sheet.jpg",
+    "git_blob_sha": "dc598f57e7ca294ebabe7216e01f909b80cea711",
+    "timestamps_seconds": [
+      0,
+      1,
+      2,
+      3,
+      4.8
+    ]
+  },
+  "criteria": [
+    "Identity against C04",
+    "Lip and jaw movement naturalness",
+    "Visible teeth and mouth anatomy",
+    "Eye gaze and blinking",
+    "Facial expression and head movement",
+    "Clothing, hands and texture stability",
+    "Freedom from visible distortion or flicker"
+  ],
+  "threshold": 9,
+  "qa": {
+    "original_source_hash_verified_locally": true,
+    "sampled_frames_viewed": true,
+    "full_playback_verified": false,
+    "mp4_archived": false,
+    "notes": "Visible lip/jaw change, teeth exposed at 3s, head inclination at 4.8s. Framing, outfit and hands broadly stable in sampled frames; identity and temporal quality not proven."
+  },
+  "not_tested": [
+    "spoken_Indonesian",
+    "voice_quality",
+    "audio_conditioned_lip_sync",
+    "long_duration",
+    "local_inference",
+    "full_body_motion"
+  ],
+  "blockers": [
+    "Free Runway offer does not generate audio.",
+    "TTS cost quote has insufficient free allowance and unknown payable coverage; no purchase attempted.",
+    "Local runtime cannot resolve external model hosts and lacks Apple Silicon MLX.",
+    "MP4 transfer to repository not verified."
+  ],
+  "main_merge_authorized": false
+}
