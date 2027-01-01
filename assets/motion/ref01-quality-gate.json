@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "stage": "V0.4-L01-N01",
+  "status": "reference_gate_defined_neural_inference_pending",
+  "reference": {
+    "id": "REF01",
+    "source": "owner supplied 230219.mp4; visual performance reference only; no face/voice cloning, motion transfer or redistribution",
+    "sha256": "d8e05d26677619316336311c37cd719a3d35fdfa4ec408a94bf8ba7b50836ce8",
+    "video": {
+      "width": 576,
+      "height": 1024,
+      "frames": 566,
+      "duration_seconds": 18.882034,
+      "codec": "hevc"
+    },
+    "audio": {
+      "codec": "aac",
+      "duration_seconds": 18.900998,
+      "sample_rate": 44100,
+      "channels": 2
+    },
+    "full_decode_passed": true,
+    "visual_observation": "Sampled frames show direct camera delivery, changing mouth shapes, teeth, eyebrow/eye/head changes, small posture/hand changes, fixed vertical framing and a platform end card. No quantitative phoneme synchronization claim."
+  },
+  "preserve": {
+    "C04": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf",
+    "R3": "83fab3fb654a1a7c0171c864fb2a701357670a17967a76c9d1c9e7f812b78519",
+    "motion": "M02 owner approved",
+    "voice": "Putri V02 master",
+    "voice_sha256": "cd171c5bbfe5f8a0824da43b23b23cf7f6c47324b75c163d2c4bd351b9e7954d"
+  },
+  "candidate": {
+    "repo": "https://github.com/ivanfioravanti/fasterliveportrait-mlx",
+    "source_commit": "d5361f4806c14fe2051eecb1dd5a89930f46db0d",
+    "mode": "webui.py Audio driving (experimental JoyVASA)",
+    "runtime": "Apple Silicon macOS",
+    "status": "not inference tested",
+    "constraints": [
+      "Do not pass WAV to existing video-only run.py CLI",
+      "Audit exact weight revision, dependency and pickle provenance before loading; no untrusted pickle",
+      "Indonesian articulation and body motion not guaranteed"
+    ]
+  },
+  "target": {
+    "first_duration_seconds": 10.44,
+    "first_native_aspect": "3:4",
+    "delivery_aspect": "9:16 after composition review",
+    "fps_min": 24,
+    "final_duration_seconds": "15–30 when quality gate passed"
+  },
+  "criteria": [
+    "C04 identity stable throughout",
+    "Audio-conditioned phoneme/viseme accuracy including closures and pauses",
+    "Realistic teeth, lip and jaw geometry",
+    "Natural coordinated eye gaze, blink and eyebrow expression",
+    "Natural subtle head movement",
+    "Stable body, clothing and hands; restrained natural gestures for final presenter",
+    "No obvious temporal warping, flicker or seam artifacts",
+    "Putri audio intact; stream durations aligned and perceptual sync verified",
+    "Professional fixed framing and natural delivery; no copied logos or end card"
+  ],
+  "threshold_per_applicable_visual_criterion": 9,
+  "prototype_p01": "retained as technical baseline, not production candidate",
+  "production_ready": false,
+  "main_merge_authorized": false,
+  "api_credits_spent": 0
+}
