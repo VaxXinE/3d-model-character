@@ -1,0 +1,13 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),a=require('./arya_motion.cjs');
+const m={streams:[{codec_type:'video',width:480,height:640,codec_name:'h264'}],format:{duration:'5.04'}};
+test('doctor args',()=>assert.deepEqual(a.parse(['doctor','--engine','/a b']),{mode:'doctor',engine:'/a b'}));
+test('research gate',()=>assert.throws(()=>a.parse(['render','--engine','x','--driver','d.mp4'])));
+test('render path',()=>assert.equal(a.parse(['render','--engine','x','--driver','a; b.mp4','--research-only']).driver,'a; b.mp4'));
+test('unknown option',()=>assert.throws(()=>a.parse(['doctor','--engine','x','--unsafe'])));
+test('duplicate',()=>assert.throws(()=>a.parse(['doctor','--engine','x','--engine','y'])));
+test('media',()=>assert.deepEqual(a.validMedia(m,4.5,5.5),{duration:5.04,width:480,height:640,codec:'h264',audio:false}));
+test('duration',()=>assert.throws(()=>a.validMedia({...m,format:{duration:'NaN'}},4.5,5.5)));
+test('multi video',()=>assert.throws(()=>a.validMedia({...m,streams:[...m.streams,...m.streams]},4.5,5.5)));
+test('dimensions',()=>assert.throws(()=>a.validMedia({...m,streams:[{...m.streams[0],width:10000}]},4.5,5.5)));
+test('safe argv',()=>{const c=a.outputCommand('/a b.png','/x; y.mp4','/z');assert.equal(c[c.indexOf('--dri_video')+1],'/x; y.mp4');assert.equal(c.includes('--animal'),false)});

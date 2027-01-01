@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "stage": "V0.3-E02",
+  "upstream": {
+    "url": "https://github.com/ivanfioravanti/fasterliveportrait-mlx.git",
+    "commit": "d5361f4806c14fe2051eecb1dd5a89930f46db0d",
+    "code_license": "MIT"
+  },
+  "weights": {
+    "repo": "ivanfioravanti/FasterLivePortrait-MLX-weights",
+    "candidate_revision": "9c6a887c659e0e5e5cae799ac8a9f867b8a93edd",
+    "files": [
+      "liveportrait_mlx/appearance_feature_extractor.npz",
+      "liveportrait_mlx/landmark.npz",
+      "liveportrait_mlx/motion_extractor.npz",
+      "liveportrait_mlx/spade_generator.npz",
+      "liveportrait_mlx/stitching.npz",
+      "liveportrait_mlx/stitching_eye.npz",
+      "liveportrait_mlx/stitching_lip.npz",
+      "liveportrait_mlx/warping_module.npz"
+    ],
+    "license_status": "model card MIT; per-weight provenance and compatibility pending actual validation"
+  },
+  "baseline": {
+    "id": "C04 + R3 + M02",
+    "identity_manifest": "assets/identity-lock.json",
+    "motion_manifest": "assets/motion/motion-lock.json"
+  },
+  "scope": "local non-commercial research benchmark",
+  "status": "adapter_candidate_not_inference_tested",
+  "production_authorized": false,
+  "main_merge_authorized": false
+}

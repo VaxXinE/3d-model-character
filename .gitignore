@@ -2,3 +2,7 @@ build/
 mpfb2/
 __pycache__/
 .venv/
+
+# Keep canonical masters and local motion inputs/results private by default.
+/assets/master/
+/motion-drivers/
