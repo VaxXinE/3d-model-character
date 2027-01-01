@@ -1,0 +1,22 @@
+{
+  "stage": "V0.4-V01",
+  "scope": "offline synthetic technical fixture only",
+  "text": "Halo, saya Arya. Senang bisa bertemu dengan Anda.",
+  "engine": "eSpeak id+f3",
+  "speed_wpm": 145,
+  "pitch": 52,
+  "metrics": {
+    "sha256": "46c35803a37a5c9c959fe4492c082839bbbc5a86782aac51b7da6e6d74fd451e",
+    "duration_seconds": 4.7266,
+    "sample_rate_hz": 16000,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "peak_dbfs": -7.18,
+    "rms_dbfs": -23.46,
+    "status": "technical_audio_pass_not_voice_approved"
+  },
+  "voice_approved": false,
+  "lip_sync_validated": false,
+  "main_merge_authorized": false,
+  "api_credits_spent": 0
+}
