@@ -1,0 +1,42 @@
+{
+  "stage": "V0.4-L01-P01",
+  "status": "procedural_research_preview_not_approved",
+  "method": "RMS amplitude-driven 2D lip deformation; no phoneme inference, no neural model",
+  "input_sha256": {
+    "portrait": "b29afc940ef9886396f34100278a94fde47243e2c6a213e6f73ad1f6a62194bf",
+    "drive": "da419be940b715ca90f4de3ae42e21b37e0872428747c776537221a04b128411",
+    "master": "cd171c5bbfe5f8a0824da43b23b23cf7f6c47324b75c163d2c4bd351b9e7954d"
+  },
+  "video": {
+    "sha256": "81e1bdd35b95a48e537f71b4a9830d22da8b51780ade6359f09c80ebbbae3d75",
+    "width": 1086,
+    "height": 1448,
+    "fps": 25,
+    "frames": 261,
+    "duration_seconds": 10.44,
+    "audio_duration_seconds": 10.44,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "roi_xyxy": [
+    438,
+    440,
+    656,
+    586
+  ],
+  "motion": {
+    "active_frames": 232,
+    "inactive_frames": 29,
+    "max_opening_px": 12.986,
+    "sampled_outside_roi_changed_pixels_before_encoding": 0
+  },
+  "checks": {
+    "baseline_hashes": true,
+    "full_decode": true,
+    "duration_alignment": true,
+    "phoneme_accuracy": false,
+    "naturalness_approved": false
+  },
+  "cost_api_credits": 0,
+  "main_merge_authorized": false
+}
