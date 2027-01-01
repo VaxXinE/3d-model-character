@@ -1,0 +1,49 @@
+{
+  "stage": "V0.4-L01-N01",
+  "status": "candidate_runner_packaged_in_chat_neural_render_pending",
+  "package": {
+    "filename": "Arya_N01_Neural_Render_Kit.zip",
+    "bytes": 5902288,
+    "sha256": "b54bcf1a498d99eb1ad89f48369a38fb6600333255a26f09b08f63eab1bad218",
+    "files": 10,
+    "runner_sha256": "cdf74db3dcd960978b4813f4c6e2fca20345687ae5b300ee79353463ac5b76a6",
+    "location": "private chat download; not committed to public repo"
+  },
+  "engine": {
+    "commit": "d5361f4806c14fe2051eecb1dd5a89930f46db0d",
+    "weight_repo": "ivanfioravanti/FasterLivePortrait-MLX-weights",
+    "candidate_revision": "c24adf27897820e1a37396987bf7c1e92b7d587e",
+    "mode": "direct internal audio pipeline; no web server",
+    "research_only": true
+  },
+  "local_tests": {
+    "passed": 7,
+    "failed": 0,
+    "coverage": [
+      "exact input hashes",
+      "wrong input rejected",
+      "synthetic numeric template",
+      "unsafe pickle global rejected",
+      "unknown template rejected",
+      "missing weight lock rejected",
+      "synthetic video mux, decoded frames, duration and overwrite/short video rejection"
+    ],
+    "mac_inference": false,
+    "weights_downloaded": false,
+    "real_template_tested": false
+  },
+  "target": {
+    "duration_seconds": 10.44,
+    "frames": 261,
+    "fps": 25,
+    "output": "Arya_N01_Neural_Review.mp4",
+    "framing": "native C04 3:4, no crop/stretch"
+  },
+  "blockers": [
+    "Linux CPU only; MLX unavailable",
+    "DNS unavailable for upstream GitHub and Hugging Face",
+    "actual model/template compatibility, Indonesian phoneme quality and production rights pending"
+  ],
+  "api_credits_spent": 0,
+  "main_merge_authorized": false
+}
