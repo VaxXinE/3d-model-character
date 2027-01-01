@@ -2,6 +2,7 @@
 // Arya local research adapter. Node 18+, no npm packages.
 const fs=require('node:fs'), path=require('node:path'), crypto=require('node:crypto'), cp=require('node:child_process'), os=require('node:os');
 const ROOT=path.resolve(__dirname,'..');
+const library=require('./motion_library.cjs');
 const UP='d5361f4806c14fe2051eecb1dd5a89930f46db0d';
 const REV='9c6a887c659e0e5e5cae799ac8a9f867b8a93edd';
 const MASTER={
@@ -11,10 +12,10 @@ const MASTER={
 const WEIGHTS=['appearance_feature_extractor','landmark','motion_extractor','spade_generator','stitching','stitching_eye','stitching_lip','warping_module'].map(n=>'liveportrait_mlx/'+n+'.npz');
 function must(ok,msg){if(!ok)throw Error(msg)}
 function parse(argv){
- const [mode,...args]=argv;must(['doctor','render'].includes(mode),'Usage: doctor|render --engine PATH [--driver FILE --research-only]');
+ const [mode,...args]=argv;must(['doctor','render'].includes(mode),'Usage: doctor|render --engine PATH [--driver FILE | --motion ID] --research-only');
  const o={mode};for(let i=0;i<args.length;i++){const k=args[i];if(k==='--research-only'){must(!o.research,'Duplicate option');o.research=true;continue}
- must(['--engine','--driver'].includes(k),'Unknown option '+k);const key=k.slice(2);must(!o[key]&&args[i+1]&&!args[i+1].startsWith('--'),'Missing/duplicate '+k);o[key]=args[++i]}
- must(o.engine,'--engine required');if(mode==='render')must(o.driver&&o.research,'Render requires --driver and --research-only');return o;
+ must(['--engine','--driver','--motion'].includes(k),'Unknown option '+k);const key=k.slice(2);must(!o[key]&&args[i+1]&&!args[i+1].startsWith('--'),'Missing/duplicate '+k);o[key]=args[++i]}
+ must(o.engine,'--engine required');if(mode==='render')must(Boolean(o.driver)!==Boolean(o.motion)&&o.research,'Render requires exactly one of --driver or --motion, and --research-only');else must(!o.driver&&!o.motion&&!o.research,'Doctor only accepts --engine');return o;
 }
 function validMedia(info,min,max){
  const v=info.streams?.filter(s=>s.codec_type==='video')??[];const duration=Number(info.format?.duration);
@@ -45,7 +46,10 @@ function preflight(o){
 function probe(p){return JSON.parse(run('ffprobe',['-v','error','-show_streams','-show_format','-of','json',p]))}
 function main(argv){
  const o=parse(argv),e=preflight(o);if(o.mode==='doctor'){console.log(JSON.stringify({status:'preflight_passed_not_inference',engine_commit:UP,weights_candidate_revision:REV,weight_hashes:e.hashes,ram_bytes:os.totalmem()},null,2));return}
- const driver=fs.realpathSync(o.driver);must(/\.(mp4|mov|webm)$/i.test(driver)&&fs.statSync(driver).size<=100*1024*1024,'Driver must be MP4/MOV/WebM <=100MiB');
+ const registered=o.motion?library.resolveDriver(o.motion,{forRender:true}):null;
+ const driver=fs.realpathSync(registered?registered.file:o.driver);must(/\.(mp4|mov|webm)$/i.test(driver)&&fs.statSync(driver).size<=100*1024*1024,'Driver must be MP4/MOV/WebM <=100MiB');
+ const originalDriverHash=fileHash(driver);
+ if(registered)must(originalDriverHash===registered.record.sha256,'Driver changed before render');
  const input=validMedia(probe(driver),4.5,5.5);
  const folder=path.join(ROOT,'build','arya-motion');fs.mkdirSync(folder,{recursive:true});const job=fs.mkdtempSync(path.join(folder,'m03-'));
  const normalized=path.join(job,'driver.mp4'),out=path.join(job,'arya-m03-local.mp4');
@@ -63,8 +67,9 @@ function main(argv){
  run('ffmpeg',['-nostdin','-v','error','-i',candidates[0],'-map','0:v:0','-an','-map_metadata','-1','-c:v','libx264','-crf','18','-pix_fmt','yuv420p','-movflags','+faststart',out]);
  const output=validMedia(probe(out),4.3,5.7);must(!output.audio&&output.codec==='h264'&&Math.abs(output.duration-input.duration)<=0.35,'Output technical regression');
  run('ffmpeg',['-nostdin','-v','error','-xerror','-i',out,'-map','0:v:0','-f','null','-']);
- checkMaster();
- const report={stage:'V0.3-M03-local',status:'rendered_pending_visual_review',engine_commit:UP,weights_candidate_revision:REV,actual_weight_sha256:e.hashes,source_sha256:MASTER['assets/master/arya-c04.png'][0],driver_sha256:fileHash(driver),normalized_driver_sha256:fileHash(normalized),output_sha256:fileHash(out),output,elapsed_seconds:(Date.now()-start)/1000,research_only:true,main_merge_authorized:false};
+ checkMaster();must(fileHash(driver)===originalDriverHash,'Driver changed during render');
+ if(registered)library.resolveDriver(o.motion,{forRender:true});
+ const report={stage:'V0.3-M03-local',status:'rendered_pending_visual_review',engine_commit:UP,weights_candidate_revision:REV,actual_weight_sha256:e.hashes,source_sha256:MASTER['assets/master/arya-c04.png'][0],driver_sha256:originalDriverHash,motion_library:registered?{id:registered.record.id,preset_id:registered.record.preset_id,gate:registered.record.gate,rights:registered.record.rights,record_status:registered.record.status}:null,normalized_driver_sha256:fileHash(normalized),output_sha256:fileHash(out),output,elapsed_seconds:(Date.now()-start)/1000,research_only:true,main_merge_authorized:false};
  fs.writeFileSync(path.join(job,'report.json'),JSON.stringify(report,null,2)+'\n',{flag:'wx'});console.log(out);console.log(JSON.stringify(report,null,2));
  }finally{fs.rmdirSync(lock)}
 }
