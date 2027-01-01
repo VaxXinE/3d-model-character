@@ -5,4 +5,6 @@ __pycache__/
 
 # Keep canonical masters and local motion inputs/results private by default.
 /assets/master/
+/assets/voice/
 /motion-drivers/
+/output/
